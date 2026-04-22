@@ -1,0 +1,1 @@
+Examples of sustainable AI include document question-answering systems using RAG, lightweight classifiers for simple tasks, and AI copilots that use retrieval instead of fine-tuning when domain knowledge changes frequently. In many cases, using a smaller model with relevant retrieved context can be more efficient than using a larger model without external knowledge.

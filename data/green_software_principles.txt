@@ -1,0 +1,1 @@
+Green software is software designed to minimize environmental impact. Some important principles include energy efficiency, carbon awareness, hardware efficiency, and reducing unnecessary computation. In AI systems, green software principles may involve using smaller models, reducing repeated inference, optimizing prompts, and avoiding wasteful retraining.
